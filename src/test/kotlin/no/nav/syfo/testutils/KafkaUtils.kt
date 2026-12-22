@@ -8,5 +8,5 @@ fun <T> mockRecords(records: List<T>): ConsumerRecords<String, T> {
     val consumerRecords = records.mapIndexed { index, record ->
         ConsumerRecord("topic", 0, index.toLong(), "key$index", record)
     }
-    return ConsumerRecords(mapOf(TopicPartition("topic", 0) to consumerRecords))
+    return ConsumerRecords(mapOf(TopicPartition("topic", 0) to consumerRecords), emptyMap())
 }

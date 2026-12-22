@@ -6,6 +6,7 @@ import no.nav.syfo.log
 import java.util.concurrent.Executors
 import kotlin.coroutines.CoroutineContext
 
+@OptIn(DelicateCoroutinesApi::class)
 fun launchBackgroundTask(
     applicationState: ApplicationState,
     action: suspend CoroutineScope.() -> Unit,
