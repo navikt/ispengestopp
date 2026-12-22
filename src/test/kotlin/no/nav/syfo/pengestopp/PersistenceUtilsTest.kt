@@ -62,7 +62,8 @@ class PersistenceUtilsTest {
     fun beforeEach() {
         verifyEmptyDB(repository)
         every { mockConsumer.poll(Duration.ofMillis(env.pollTimeOutMs)) } returns ConsumerRecords(
-            mapOf(stoppAutomatikkTopicPartition to listOf(hendelseRecord))
+            mapOf(stoppAutomatikkTopicPartition to listOf(hendelseRecord)),
+            emptyMap(),
         )
         every { mockConsumer.commitSync() } returns Unit
     }

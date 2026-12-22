@@ -10,7 +10,7 @@ in a database and posted on a kafka queue.
 * Kotlin
 * Ktor
 * Gradle
-* JDK 21
+* JDK 25
 * Kafka
 * Spek
 
